@@ -2,6 +2,8 @@ A minimalist, single-transistor spring reverb interface designed to connect a co
 
 Powered entirely by the console's 48 V phantom supply, the circuit requires no external power supply.
 
+![Discrete spring reverb schematic](schematic.svg)
+
 ### Features
 - Fully discrete BC550C-based topology
 - +4 dBu nominal unbalanced auxiliary input
